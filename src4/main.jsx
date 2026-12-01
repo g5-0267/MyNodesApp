@@ -1,5 +1,5 @@
 import "./index.css";
-
+import {lazy,Suspense} from "react";
 import { AuthSessionInitializer } from "./Session";
 
 import { SignIn } from "./SignIn";
