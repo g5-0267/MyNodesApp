@@ -1,19 +1,14 @@
-import { lazy, StrictMode, Suspense } from "react";
-import { createRoot } from "react-dom/client";
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route
-} from "react-router-dom";
-
-import { ToastContainer } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
 import "./index.css";
 
 import { AuthSessionInitializer } from "./session";
+
 import { SignIn } from "./SignIn";
 import { SignUp } from "./SignUp";
 import { Protected } from "./Protected";
+import { App } from "./App";
+
+// import { AddForm } from "./AddForm";
+// import { UpdateForm } from "./UpdateForm";
 
 const Home = lazy(() => import("./Home"));
 const Students = lazy(() => import("./Student"));
@@ -21,6 +16,7 @@ const Students = lazy(() => import("./Student"));
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <Router>
+      {/* Initialize session */}
       <AuthSessionInitializer />
 
       <ToastContainer
@@ -35,9 +31,10 @@ createRoot(document.getElementById("root")).render(
           <Route path="/" element={<Home />} />
           <Route path="/signin" element={<SignIn />} />
           <Route path="/signup" element={<SignUp />} />
-
           <Route element={<Protected />}>
-            <Route path="/students" element={<Students />} />
+            <Route path="/dashboard" element={<App />}/>
+            {/* <Route path="/add" element={<AddForm />} /> */}
+            {/* <Route path="/update/:id" element={<UpdateForm />} /> */}
           </Route>
 
           <Route path="/logout" element={<Home />} />

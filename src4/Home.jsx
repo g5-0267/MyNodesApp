@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";//output pa login email=riddhi@gmail.com password:riddhi
+import { useNavigate } from "react-router-dom";
 
 export default function Home() {
   const navigate = useNavigate();
@@ -24,7 +24,7 @@ export default function Home() {
       }}
     >
       <nav className="fxc jsb p2">
-        <h3 className="clr2">LOGO</h3>
+        <h3 className="clr0">LOGO</h3>
 
         <div>
           <button
