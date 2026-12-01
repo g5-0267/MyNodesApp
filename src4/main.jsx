@@ -1,6 +1,6 @@
 import "./index.css";
 
-import { AuthSessionInitializer } from "./session";
+import { AuthSessionInitializer } from "./Session";
 
 import { SignIn } from "./SignIn";
 import { SignUp } from "./SignUp";
