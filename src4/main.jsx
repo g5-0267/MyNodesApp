@@ -1,7 +1,10 @@
-import "./index.css";
-import {lazy,Suspense} from "react";
+import { StrictMode, Suspense, lazy } from "react";
+import { createRoot } from "react-dom/client";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 import { AuthSessionInitializer } from "./Session";
-
+import "./index.css";
 import { SignIn } from "./SignIn";
 import { SignUp } from "./SignUp";
 import { Protected } from "./Protected";
