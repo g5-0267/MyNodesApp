@@ -1,0 +1,33 @@
+Test:card and prop exercise
+App.jsx:write plan and how to do the job and then comment this section
+
+i know how to plan and create responsive layout
+i know how to create beautiful UI
+i know how to create React App
+i am a frontend developer
+
+Parent Box(controller) and children boxes,wrapper box and content boxes
+Position,external css,internal css,inline css
+Flex,Grid,Media Query
+
+Buttons,links,dropdown,seachbox
+Cards
+Images,Carousel,Charts
+
+Component,props
+Combining components as per requirement
+Js Functions:map,filter,sort,slice,reduce
+onClick handlers,onSubmit handlers
+
+1-12-2027
+What is Capstone?Just like final top stone that completes a building,a capstone Project combines everything you studied in
+separate subjects(Frontend,Backend,Networks,DBMS) in one real working system.
+
+Important Parts & Phases of a CSE Full-Stack Capstone(React+Database)
+Every project-regardless of domin -is broken down into 5 core enginerring phases:
+
+phase1: Requirement analysis and system flow
+phase2:Database design and architecture
+phase3:Backend and security Implemention
+phase4:React frontend and end to end integration
+phase5:testing, deployment

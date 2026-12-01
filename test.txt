@@ -1,0 +1,42 @@
+Test:
+2 most important topics:
+Min 25 Max 50 words
+
+react: 1.it is used to make ux better
+2.it is a single page application.
+3.we make components.
+4.it is a libray not a framework.
+5.server run when we are writing in correct folder.
+6.it is fast response using virtual DOM.
+
+DOM:
+1.DOM stands for document object model.
+2.Dom is a tree of objects.
+3.html tags are stored as a object in DOM.
+4.Virtual DOM is a copy of DOM.
+5.JavaScript uses the DOM to access, change, add, or delete HTML elements and their content.
+6.DOM represents the structure of a webpage.
+
+React-Router:
+1.It helps us navigate between different pages.
+2.It changes the URL without refreshing the entire page.
+3.It makes Single Page Applications (SPA) possible.
+4.It helps manage multiple routes in a React application.
+5.It supports dynamic routing.
+
+Context API:
+1.It is used to share data between multiple components without passing props manually at every level.
+2.To avoid prop drilling.
+3.To manage global data.
+4.To make data accessible to child components.
+5.To reduce unnecessary prop passing.
+
+API:
+1.API full form is Application programming interface.
+2.It is a way through which two applications communicate with each other.
+3.In React, APIs are commonly used to fetch data from a server or send data to a database.
+4.To display dynamic information.
+5.To perform CRUD operations.
+
+what you can create: layout,component,UI,SPA,a System
+System requires routing,global state management,consuming API
